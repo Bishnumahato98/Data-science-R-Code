@@ -14,3 +14,4 @@ Obtained Data/bandwidth.csv
 
 # But include zipped CSVs
 !Obtained Data/*.csv.zip
+.Rproj.user
